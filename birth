@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+       
+       .birthday{
+           color:rgb(224, 0, 90);
+       }
+       
+       .details{
+           background-color: rgb(235, 167, 195);
+           padding: 15px;
+           border: 3px solid rgb(59, 30, 59);
+           width: 300px;
+           height: 200px;
+           overflow: auto;
+           position: relative;
+           left: 50px;
+           margin-bottom: 10px;
+           margin-top: 10px;
+       }
+        
+        
+        
+        
+        
+        
+    </style>
+  
+    <title>Spin-off of "Project: Event invite"</title>
+</head>
+<body>
+
+    <h1>🎉 You're Invited! 🎉</h1>
+
+    <h2>John's <span class="birthday">Birthday</span> Party</h2>
+
+    <p>Hello!</p>
+
+    <p>
+       <strong> I am very happy to invite you to my birthday party. 
+        It will be a fun evening with music, games, food, and great company!</strong>
+    </p>
+<div class="details">
+    <h3>📅 Event Details:</h3>
+    <ul>
+        <li><strong>Date:</strong> May 10, 2026</li>
+        <li><strong>Time:</strong> 6:00 PM – 10:00 PM</li>
+        <li><strong>Location:</strong> 123 Green Street, Astana</li>
+    </ul>
+
+    <h3>🎈 What to Expect:</h3>
+    <ul>
+        <li>Delicious food and drinks</li>
+        <li>Fun games and activities</li>
+        <li>Music and dancing</li>
+        <li>Birthday cake 🎂</li>
+    </ul>
+
+    <h3>📞 RSVP:</h3>
+    <p>
+        Please let me know if you can come.
+    </p>
+    <p>
+        Phone: +7 777 123 4567<br>
+        Email: example@email.com
+    </p>
+
+    <h3>👥 Guest List:</h3>
+    <ol>
+        <li>Alex</li>
+        <li>Maria</li>
+        <li>David</li>
+        <li>Sophia</li>
+    </ol>
+</div>
+    <p>
+        I really hope you can join us and celebrate together!
+    </p>
+
+    <p>Best wishes,<br>John</p>
+
+</body>
+</html>
